@@ -75,7 +75,7 @@ Ejemplo de documento JSON
 }
 
 4. Ventajas del esquema flexible en MongoDB
-✔ Ventajas
+Ventajas
 
 Admite evolución rápida: puedes agregar o quitar campos sin migraciones complejas.
 
